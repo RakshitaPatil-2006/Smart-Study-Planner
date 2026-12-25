@@ -1,36 +1,29 @@
 # Smart Study Planner
 
 ## Project Description
-Smart Study Planner is a Python-based application designed to help students organize their study schedules, manage academic tasks, track deadlines, and monitor their study progress.
+Smart Study Planner is a Python-based application designed to help students organize their study schedules, manage tasks, and track deadlines efficiently.
 
 ## Features
-- Add new study tasks.
-- View all study tasks.
-- Update existing tasks.
-- Delete tasks.
-- Mark tasks as completed.
-- Set task priorities (High, Medium, Low).
-- Generate study progress reports.
-- Identify overdue tasks.
+- Add study tasks
+- Set study dates and deadlines
+- Set task priorities (High, Medium, Low)
+- View all study tasks
+- Track pending tasks
+- Mark tasks as completed
 
 ## Technologies Used
-- **Programming Language:** Python
-- **Database:** SQLite
-- **Libraries:** Pandas
-- **Development Environment:** Jupyter Notebook
+- Python
+- SQL
+- Jupyter Notebook
 
-## Database
-The application uses SQLite to store study tasks, deadlines, priorities, and completion status.
-
-## Project Files
-- `Smart_Study_Planner.ipynb` – Main Python application.
-- `study_planner.db` – SQLite database.
+## Project Purpose
+The main purpose of this project is to help students manage their study time effectively and complete their tasks before deadlines.
 
 ## Future Improvements
-- Study reminders and notifications.
-- Calendar-based study planning.
-- Graphical dashboard for study progress.
-- Subject-wise performance analysis.
+- User login and registration
+- Reminder notifications
+- Progress tracking
+- Web-based user interface
 
 ## Author
-BCA Student
+BCA Final Year Project
