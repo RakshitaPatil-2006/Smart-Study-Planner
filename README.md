@@ -27,3 +27,15 @@ The main purpose of this project is to help students manage their study time eff
 
 ## Author
 BCA Final Year Project
+
+
+## Project Screenshots
+
+### 1. Main Menu
+![Main Menu](screenshots/main_menu.png)
+
+### 2. Reports
+![Reports](screenshots/reports.png)
+
+### 3. Tasks
+![Tasks](screenshots/tasks.png)
