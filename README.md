@@ -28,7 +28,6 @@ The main purpose of this project is to help students manage their study time eff
 ## Author
 BCA Final Year Project
 
-
 ## Project Screenshots
 
 ## Project Screenshots
@@ -38,3 +37,20 @@ BCA Final Year Project
 ![Reports](screenshots/reports.png)
 
 ![Tasks](screenshots/tasks.png)
+
+## Installation and Setup
+
+### Requirements
+- Python 3.x
+- SQLite (included with Python through the sqlite3 module)
+
+### How to Run
+
+1. Download or clone this repository.
+2. Open the project folder.
+3. Launch Jupyter Notebook.
+4. Open `Smart_Study_Planner.ipynb`.
+5. Run the notebook cells in order.
+
+### Database
+The application uses SQLite to store study tasks and related information. The database file is `study_planner.db`.
