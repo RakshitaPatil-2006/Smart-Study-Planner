@@ -31,11 +31,10 @@ BCA Final Year Project
 
 ## Project Screenshots
 
-### 1. Main Menu
+## Project Screenshots
+
 ![Main Menu](screenshots/main_menu.png)
 
-### 2. Reports
 ![Reports](screenshots/reports.png)
 
-### 3. Tasks
 ![Tasks](screenshots/tasks.png)
